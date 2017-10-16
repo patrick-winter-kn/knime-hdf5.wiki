@@ -18,7 +18,7 @@
 
 2 - if there's already a dataset, find out its datatype  
 3 - list the names of all attributes in a treeElement  
-4 - if you want to create something which already exists, give the possibility to override  
+4 - if you want to create something which already exists, give the possibility to override (which should be used in createInstance() and not getInstance())  
 5 - give the possibility to use more than one dataset at once (like in the dialog of Node ColumnFilter) and add all the names as Strings into a dataset  
 6 - with Flow Variables  
 7 - still missing
